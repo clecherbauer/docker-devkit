@@ -21,7 +21,7 @@ A collection of helper scripts that turn plain Docker installations into a more 
 
 **Installation**
 ```bash
-wget -q -O - "https://raw.githubusercontent.com/clecherbauer/tools/docker-devkit/master/linux/setup.sh" | bash
+wget -q -O - "https://raw.githubusercontent.com/clecherbauer/docker-devkit/refs/heads/master/linux/setup.sh" | bash
 ```
 The script installs the toolchain, ensures daemons are started, and downloads configuration such as `/opt/traefik.toml`. You may be prompted for `sudo` when system-level files need to be written.
 
